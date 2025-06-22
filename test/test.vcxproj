@@ -139,10 +139,62 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="BackupDancer.cpp" />
+    <ClCompile Include="CherryBomb.cpp" />
+    <ClCompile Include="DancingZombie.cpp" />
+    <ClCompile Include="FlyingZombie.cpp" />
+    <ClCompile Include="FootballZombie.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="GameOver.cpp" />
+    <ClCompile Include="HighscoreScreen.cpp" />
+    <ClCompile Include="InstructionScreen.cpp" />
+    <ClCompile Include="Level.cpp" />
+    <ClCompile Include="Level1.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="MenuScreen.cpp" />
+    <ClCompile Include="PauseScreen.cpp" />
+    <ClCompile Include="Peashooter.cpp" />
+    <ClCompile Include="Plant.cpp" />
+    <ClCompile Include="PlantFactory.cpp" />
+    <ClCompile Include="Projectile.cpp" />
+    <ClCompile Include="Repeater.cpp" />
+    <ClCompile Include="Scoreboard.cpp" />
+    <ClCompile Include="SimpleZombie.cpp" />
+    <ClCompile Include="Snowpea.cpp" />
+    <ClCompile Include="Sun.cpp" />
+    <ClCompile Include="Sunflower.cpp" />
+    <ClCompile Include="SunManager.cpp" />
+    <ClCompile Include="Wallnut.cpp" />
+    <ClCompile Include="ZombieFactory.cpp" />
     <ClCompile Include="Zombies.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="BackupDancer.h" />
+    <ClInclude Include="CherryBomb.h" />
+    <ClInclude Include="DancingZombie.h" />
+    <ClInclude Include="FlyingZombie.h" />
+    <ClInclude Include="FootballZombie.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="GameOver.h" />
+    <ClInclude Include="HighscoreScreen.h" />
+    <ClInclude Include="InstructionScreen.h" />
+    <ClInclude Include="Level.h" />
+    <ClInclude Include="Level1.h" />
+    <ClInclude Include="MenuScreen.h" />
+    <ClInclude Include="PauseScreen.h" />
+    <ClInclude Include="Peashooter.h" />
+    <ClInclude Include="Plant.h" />
+    <ClInclude Include="PlantFactory.h" />
+    <ClInclude Include="Projectile.h" />
+    <ClInclude Include="Repeater.h" />
+    <ClInclude Include="Scoreboard.h" />
+    <ClInclude Include="SimpleZombie.h" />
+    <ClInclude Include="Snowpea.h" />
+    <ClInclude Include="Sun.h" />
+    <ClInclude Include="Sunflower.h" />
+    <ClInclude Include="SunManager.h" />
+    <ClInclude Include="Wallnut.h" />
+    <ClInclude Include="ZombieFactory.h" />
     <ClInclude Include="Zombies.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
